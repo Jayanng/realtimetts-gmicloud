@@ -104,7 +104,7 @@ Behavior notes, verified live:
 
 Hear what the engine produces: [inworld-tts-2, voice Dennis](assets/samples/inworld-tts-2-dennis.mp3) (10.5 s, MP3).
 
-Generated live 2026-11-26 with realtimetts-gmicloud 0.1.0, model , voice . Text spoken: "Hello! This is a sample of GMI Cloud voices in RealtimeTTS. Your app can now speak in two hundred and eighty two voices, in over two hundred languages, in real time."
+Generated live 2026-11-26 with realtimetts-gmicloud 0.1.0, model inworld-tts-2, voice Dennis. Text spoken: "Hello! This is a sample of GMI Cloud voices in RealtimeTTS. Your app can now speak in two hundred and eighty two voices, in over two hundred languages, in real time."
 
 ## License
 
