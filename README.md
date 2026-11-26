@@ -100,6 +100,12 @@ Behavior notes, verified live:
 - Permanent HTTP errors (e.g. 401/404) fail immediately; only 408/429/5xx are
   retried while polling.
 
+## Audio sample
+
+Hear what the engine produces: [inworld-tts-2, voice Dennis](assets/samples/inworld-tts-2-dennis.mp3) (10.5 s, MP3).
+
+Generated live 2026-11-26 with realtimetts-gmicloud 0.1.0, model , voice . Text spoken: "Hello! This is a sample of GMI Cloud voices in RealtimeTTS. Your app can now speak in two hundred and eighty two voices, in over two hundred languages, in real time."
+
 ## License
 
 Apache-2.0
